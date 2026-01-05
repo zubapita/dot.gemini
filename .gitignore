@@ -1,0 +1,30 @@
+# --- 認証情報・機密情報 (絶対に同期させない) ---
+# APIキーやOAuthトークンが含まれる可能性のあるファイル
+credentials.json
+token.pickle
+*.pem
+*.key
+key.json
+.env
+installation_id
+
+# --- OS固有のゴミファイル ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- キャッシュ・一時ファイル ---
+__pycache__/
+*.log
+.cache/
+tmp/
+
+# --- ローカル固有の設定ファイル ---
+# アカウントごとに値が変わる設定ファイルそのものを除外する場合
+config.local.yaml
+settings.json
+settings-backup.json
+state.json
+
+# --- antigravity関連 ---
+antigravity/
